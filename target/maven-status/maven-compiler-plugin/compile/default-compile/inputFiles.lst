@@ -1,0 +1,5 @@
+/home/alumnet/videojoc-catalog/src/main/java/videogames/ui/MainApp.java
+/home/alumnet/videojoc-catalog/src/main/java/videogames/dao/BaseXVideojocDAOImpl.java
+/home/alumnet/videojoc-catalog/src/main/java/videogames/dao/VideojocDAO.java
+/home/alumnet/videojoc-catalog/src/main/java/videogames/db/BaseXConnection.java
+/home/alumnet/videojoc-catalog/src/main/java/videogames/model/Videojoc.java

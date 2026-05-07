@@ -1,0 +1,34 @@
+{
+    "folders": [
+        {
+            "path": "."
+        }
+    ],
+    "settings": {
+        "java.project.referencedLibraries": [
+            "lib/**/*.jar"
+        ],
+        "java.dependency.showMembers": true,
+        "java.dependency.packagePresentation": "flat",
+        "maven.executable.preferMavenWrapper": true,
+        "maven.view": "hierarchical",
+        "[java]": {
+            "editor.defaultFormatter": "redhat.java",
+            "editor.formatOnSave": true
+        }
+    },
+    "launch": {
+        "version": "0.2.0",
+        "configurations": [
+            {
+                "type": "java",
+                "name": "Launch MainApp",
+                "request": "launch",
+                "mainClass": "videogames.ui.MainApp",
+                "projectName": "videojoc-catalog",
+                "preLaunchTask": "Run MainApp (Maven)",
+                "console": "integratedTerminal"
+            }
+        ]
+    }
+}

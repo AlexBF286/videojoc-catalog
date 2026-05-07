@@ -1,0 +1,5 @@
+videogames/dao/VideojocDAO.class
+videogames/ui/MainApp.class
+videogames/dao/BaseXVideojocDAOImpl.class
+videogames/db/BaseXConnection.class
+videogames/model/Videojoc.class

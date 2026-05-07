@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch MainApp (Maven)",
+            "request": "launch",
+            "mainClass": "videogames.ui.MainApp",
+            "projectName": "videojoc-catalog",
+            "cwd": "${workspaceFolder}",
+            "preLaunchTask": "maven: exec:java",
+            "console": "integratedTerminal",
+            "internalConsoleOptions": "neverOpen"
+        }
+    ]
+}
